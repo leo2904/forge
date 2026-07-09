@@ -1,7 +1,20 @@
 # Forge
 
-**Own your knowledge**
+> **Own your knowledge.**
 
-Forge is a personal knowledge platform built around long-term ownership of identity, projects and knowledge rather than any specific AI model or inference engine
+Forge is a local-first AI framework built around a simple principle:
 
-> Knowledge first. Models second
+**Your knowledge should outlive any AI model.**
+
+Models, inference engines, and infrastructure are replaceable.
+Your knowledge is not.
+
+> **Knowledge first. Models second.**
+
+## Principles
+
+- Local-first
+- Model-agnostic
+- Modular by design
+- Architecture-driven
+- Knowledge-centric
