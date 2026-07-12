@@ -1,7 +1,9 @@
 # ADR-0013 - Dependency Rules
 
 ## Status
-Proposed
+
+Accepted
+2026-07-12
 
 ## Context
 Long-term maintainability depends on controlled dependencies.

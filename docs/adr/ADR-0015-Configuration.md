@@ -1,7 +1,9 @@
 # ADR-0015 - Configuration
 
 ## Status
-Proposed
+
+Accepted
+2026-07-12
 
 ## Context
 Forge must be configurable without affecting the domain.

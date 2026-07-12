@@ -1,7 +1,9 @@
 # ADR-0010 - Services
 
 ## Status
-Proposed
+
+Accepted
+2026-07-12
 
 ## Context
 Capabilities require implementations without coupling the Kernel.

@@ -18,3 +18,7 @@ Your knowledge is not.
 - Modular by design
 - Architecture-driven
 - Knowledge-centric
+
+## Documentation
+
+Project documentation is available under the `docs/` directory.

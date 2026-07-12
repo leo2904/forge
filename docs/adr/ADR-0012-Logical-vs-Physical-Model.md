@@ -1,7 +1,9 @@
 # ADR-0012 - Logical vs Physical Model
 
 ## Status
-Proposed
+
+Accepted
+2026-07-12
 
 ## Context
 Conceptual and storage models evolve at different rates.

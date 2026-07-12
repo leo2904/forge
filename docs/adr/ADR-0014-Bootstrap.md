@@ -1,7 +1,9 @@
 # ADR-0014 - Bootstrap
 
 ## Status
-Proposed
+
+Accepted
+2026-07-12
 
 ## Context
 Forge requires a deterministic startup sequence.
