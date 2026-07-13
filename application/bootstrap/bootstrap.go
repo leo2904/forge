@@ -25,7 +25,7 @@ func New(output io.Writer, errorOutput io.Writer) *App {
 	logger := logging.New(errorOutput)
 
 	profileService := profiles.NewDefaultService()
-	inferenceService := inference.NewDummyService()
+	inferenceService := inference.NewTextGenerationService(cfg.InferenceRunnerPath)
 	executionPipeline := pipeline.New(profileService, inferenceService)
 	executionKernel := kernel.New(executionPipeline)
 	cliHandler := cli.NewHandler(executionKernel, output)
