@@ -37,6 +37,9 @@ An ADR starts as Proposed and becomes Accepted only after the corresponding impl
 -   Build the smallest useful vertical slice first.
 -   Avoid speculative architecture.
 -   Implement only what the current milestone requires.
+-   Prefer real system boundaries over artificial abstractions.
+        When possible, test the actual architectural boundary instead of introducing interfaces, mocks or adapters created solely for testing.
+        Test-only abstractions should be introduced only when they provide clear architectural value beyond simplifying tests.
 
 ## Go Guidelines
 
