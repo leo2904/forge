@@ -1,7 +1,9 @@
 # ADR-0002 - Workspace Structure
 
 ## Status
-Proposed
+
+Accepted
+2026-07-12
 
 ## Context
 

@@ -25,6 +25,8 @@ Read in this order:
 
 Never invent architecture already covered by an ADR.
 
+An ADR starts as Proposed and becomes Accepted only after the corresponding implementation has been merged into main.
+
 ## Core Principles
 
 -   Own your knowledge.
@@ -35,6 +37,9 @@ Never invent architecture already covered by an ADR.
 -   Build the smallest useful vertical slice first.
 -   Avoid speculative architecture.
 -   Implement only what the current milestone requires.
+-   Prefer real system boundaries over artificial abstractions.
+        When possible, test the actual architectural boundary instead of introducing interfaces, mocks or adapters created solely for testing.
+        Test-only abstractions should be introduced only when they provide clear architectural value beyond simplifying tests.
 
 ## Go Guidelines
 
@@ -78,3 +83,9 @@ A milestone is complete only if it delivers a working vertical slice of function
 
 When architecture must change, propose a new ADR instead of silently
 modifying the design.
+
+## Development Workflow
+
+Each GitHub Issue should be implemented in a dedicated branch and a dedicated AI conversation.
+Do not reuse previous implementation conversations for unrelated work.
+The repository is the source of truth, not the conversation history.

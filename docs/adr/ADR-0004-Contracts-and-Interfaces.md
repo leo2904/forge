@@ -1,7 +1,9 @@
 # ADR-0004 - Contracts and Interfaces
 
 ## Status
-Proposed
+
+Accepted
+2026-07-12
 
 ## Context
 

@@ -1,7 +1,9 @@
 # ADR-0009 - Capabilities
 
 ## Status
-Proposed
+
+Accepted
+2026-07-12
 
 ## Context
 Profiles define execution strategies but should remain reusable and free from implementation details.

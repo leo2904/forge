@@ -18,3 +18,25 @@ Your knowledge is not.
 - Modular by design
 - Architecture-driven
 - Knowledge-centric
+
+## Documentation
+
+Project documentation is available under the `docs/` directory.
+
+## Local Inference
+
+Forge executes inference through an external runner configured with
+`FORGE_INFERENCE_RUNNER`.
+
+The runner contract is intentionally minimal:
+
+- stdin: prompt text
+- stdout: generated text
+- stderr: diagnostics
+- exit code: success or failure
+
+Example:
+
+```sh
+FORGE_INFERENCE_RUNNER=/path/to/runner forge ask "hello"
+```

@@ -1,9 +1,15 @@
 package config
 
+import "os"
+
 type Config struct {
-	AppName string
+	AppName             string
+	InferenceRunnerPath string
 }
 
 func Load() Config {
-	return Config{AppName: "forge"}
+	return Config{
+		AppName:             "forge",
+		InferenceRunnerPath: os.Getenv("FORGE_INFERENCE_RUNNER"),
+	}
 }

@@ -1,7 +1,9 @@
 # ADR-0001 - Personal AI Platform Architecture
 
 ## Status
-Proposed
+
+Accepted
+2026-07-12
 
 ## Context
 Forge is intended to be a long-lived personal knowledge platform. AI models and inference engines evolve rapidly, therefore the architecture must remain independent from any particular technology.

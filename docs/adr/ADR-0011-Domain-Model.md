@@ -1,7 +1,9 @@
 # ADR-0011 - Domain Model
 
 ## Status
-Proposed
+
+Accepted
+2026-07-12
 
 ## Context
 The ubiquitous language is established.
